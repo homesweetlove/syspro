@@ -1,3 +1,13 @@
+<p align="center">
+  <strong>English</strong> |
+  <a href="./README.ko.md">한국어</a> |
+  <a href="./README.ja.md">日本語</a> |
+  <a href="./README.zh-CN.md">简体中文</a> |
+  <a href="./README.es.md">Español</a> |
+  <a href="./README.de.md">Deutsch</a> |
+  <a href="./README.fr.md">Français</a>
+</p>
+
 # System Programming in C on Linux — 시스템 프로그래밍
 
 Coursework and practice exercises for the System Programming (시스템 프로그래밍) course at Daegu Catholic University. The repository collects C programs for Linux and POSIX APIs: standard and low-level file I/O, file status and directories, record locking, process control, simple shells, dynamic memory, and signals.
@@ -128,7 +138,12 @@ syspro/
 ├── hello.txt
 ├── LICENSE         # MIT
 ├── README.md
-└── README.ko.md
+├── README.ko.md
+├── README.ja.md
+├── README.zh-CN.md
+├── README.es.md
+├── README.de.md
+└── README.fr.md
 ```
 
 ## License
